@@ -10,10 +10,17 @@ A real-time Client-Server application built with **Java** and **MySQL**. This sy
 
 ## 📸 Screenshots
 
-| Student Registration | Admin Dashboard |
+### Student Client Interface
+
+| Registration Form | Status Check | Success Message |
+|---|---|---|
+| ![Registration](Client1.png) | ![Status](Client2.png)
+
+### Admin Dashboard
+
+| Main Panel | Request View |
 |---|---|
-| ![Client GUI](screenshots/client_gui.png) | ![Admin GUI](screenshots/admin_gui.png) |
-| *Student Panel for Registration* | *Admin Panel for Allocation* |
+| ![View Available Rooms](Admin1.png) | ![View Requests](Admin2.png) | ![Room Full](Admin3.png) | ![Allocate Room](Admin4.png) |
 
 ## 🚀 Key Features
 - **Student Panel:** Register with details and check allocation status in real-time.
